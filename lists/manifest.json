@@ -1,20 +1,20 @@
 {
-  "generated": "2026-12-04T03:49:45.223Z",
+  "generated": "2026-12-05T11:25:35.892Z",
   "files": {
     "hagezi-multi.txt": {
-      "sha256": "13a8022b1fa221343ef178ffdebe5bb37e070041cdb5dbb10d7c1d7c4aa30d66",
-      "bytes": 4170153,
-      "lines": 177594
+      "sha256": "b9b2d43e11e57927a56269c32470d14a656242b2658e56fbc6357989b636f027",
+      "bytes": 4246543,
+      "lines": 181111
     },
     "oisd-full.txt": {
-      "sha256": "765d6e87ddbdd98db05946e0aee3a5e4ea6ee69d5166cb2559cc2c56ea9ab2c5",
-      "bytes": 4162871,
-      "lines": 213191
+      "sha256": "28e6d0710a392ddddec2f46b2534bad87d95f4a49a5a3ad16d3b2aa155e6b888",
+      "bytes": 4181980,
+      "lines": 213936
     },
     "oisd-small.txt": {
-      "sha256": "1cb84819f97eb81b1377a99175d6a153f14d76f428194c3c3d41aa750b874310",
-      "bytes": 1451324,
-      "lines": 64001
+      "sha256": "0179dc8b42d7374f2b3f63cb096eccb0c8e892f7b28dfe9d557ab736c509e67d",
+      "bytes": 1457180,
+      "lines": 64260
     }
   }
 }
